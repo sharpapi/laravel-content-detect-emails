@@ -7,6 +7,8 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/sharpapi/laravel-content-detect-emails.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-content-detect-emails)
 [![Total Downloads](https://img.shields.io/packagist/dt/sharpapi/laravel-content-detect-emails.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-content-detect-emails)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on **2027-06-16**. Until then `detectEmails()` keeps working and raises an `E_USER_DEPRECATED` notice. Plan a replacement before that date.
+
 Check the details at SharpAPI's [AI Emails Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/emails-detector) page.
 
 ---
@@ -165,6 +167,20 @@ php artisan boost:update --discover # already using Boost
 ```
 
 Select `sharpapi/laravel-content-detect-emails` when Boost lists the packages it found. The skill loads on demand; no always-on guideline is added.
+
+---
+
+## Links
+
+The endpoint behind this package is retired on 2027-06-16. Learn more about [SharpAPI Content & Marketing Automation APIs](https://sharpapi.com/en/catalog/ai/content-marketing-automation) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Address Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector)
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
+- [AI Content Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/ai-content-detector)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
 
 ---
 

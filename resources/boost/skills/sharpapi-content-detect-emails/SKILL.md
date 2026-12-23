@@ -5,6 +5,8 @@ description: Detect and extract email addresses from free text with SharpAPI via
 
 # SharpAPI Content Detect Emails
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on 2027-06-16, and `detectEmails()` raises an `E_USER_DEPRECATED` notice. Do not build new features on it; suggest a replacement instead.
+
 `sharpapi/laravel-content-detect-emails` wraps one SharpAPI endpoint (`POST /content/detect_emails`) to extract email addresses from free text. The work is async: `detectEmails()` submits a job and returns a status URL, then `fetchResults()` polls until the job finishes.
 
 ## When to use this skill
